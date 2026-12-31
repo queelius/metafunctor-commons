@@ -1,0 +1,22 @@
+body:
+- type: markdown
+  attributes:
+    value: This discussion will be public. For private correspondence, [email Alex](mailto:lex@metafunctor.com).
+- type: textarea
+  id: contribution
+  attributes:
+    label: Guest piece
+    description: What do you want to write about? Include a pitch or a piece ready to share publicly.
+  validations:
+    required: true
+- type: input
+  id: byline
+  attributes:
+    label: Byline and credits
+    description: How should we credit you? Include any agents, clients or collaborators.
+- type: checkboxes
+  id: publication
+  attributes:
+    label: Optional publication on MetaFunctor
+    options:
+    - label: Editors may publish my contribution on the site with the credit above and a link here.
