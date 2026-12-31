@@ -1,7 +1,7 @@
 body:
 - type: markdown
   attributes:
-    value: This discussion will be public. For private correspondence, [email Alex](mailto:lex@metafunctor.com).
+    value: This discussion will be public. For private correspondence, [email Alex](mailto:letters@metafunctor.com).
 - type: textarea
   id: contribution
   attributes:

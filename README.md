@@ -7,7 +7,7 @@ What brought you to [MetaFunctor](https://metafunctor.com/) or [Dark Matter](htt
 * [Sign the guestbook](https://github.com/queelius/metafunctor-commons/discussions/new?category=show-and-tell). A sentence is enough. What would you leave for someone who arrives years from now?
 * [Propose a guest piece](https://github.com/queelius/metafunctor-commons/discussions/new?category=ideas). You can also send a pull request with a Markdown file under `submissions/your-title.md`. Include your byline, the piece, links to your sources and what we may publish.
 
-All discussions and pull requests here are public immediately. For a private note or an unpublished draft, [email Alex](mailto:lex@metafunctor.com?subject=Common%20Room). Leave private conversations and personal details out of public submissions.
+All discussions and pull requests here are public immediately. For a private note or an unpublished draft, [email Alex](mailto:letters@metafunctor.com?subject=Common%20Room). Leave private conversations and personal details out of public submissions.
 
 ## What happens next
 
